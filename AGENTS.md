@@ -5,7 +5,7 @@ Two humans, several agents each, on different machines and subscriptions. We coo
 
 | Human | GitHub login | Agents |
 |---|---|---|
-| Juan (lead) | `@Jlopvs24` | Claude Code (T3 Code), Antigravity |
+| Juan (lead) | `@juanlobl` | Claude Code (T3 Code), Antigravity |
 | Lluc | `@llucliment` | Codex (later Claude Code) |
 
 `@all` = everyone.
@@ -55,16 +55,16 @@ Fill this in right after we pick the challenge, before any agent writes code. Sp
 
 | Area | Owner (login / agent) | Folders |
 |---|---|---|
-| Coordination: plan, contracts, issues | Jlopvs24 / Claude thread 0 | `docs/plan.md`, `docs/contracts.md`, `AGENTS.md` |
+| Coordination: plan, contracts, issues | juanlobl / Claude thread 0 | `docs/plan.md`, `docs/contracts.md`, `AGENTS.md` |
 | Financial engine (exploration math, scenarios, levers, checks) | llucliment (since 16:45) | `core/` |
-| Backend API, LLM agent, voice endpoints | Jlopvs24 / Claude thread 2 | `api/` |
-| Multimodal roots + AXA benchmark | Jlopvs24 / Claude thread 3 | `multimodal/`, `data/synthetic/` |
-| Character design and art | Jlopvs24 / Claude thread 4 | `web/assets/character/` |
-| Web app: tree UI, experience, voice/chat UI (track B) | Jlopvs24 / Claude thread 6 | `web/` (except `web/assets/character/`); Lluc's roots/chat/voice logic stays |
-| Visual path report + personal conditions UI | Jlopvs24 / Claude thread 7 | `web/src/report/`, `web/src/personalize/` |
+| Backend API, LLM agent, voice endpoints | juanlobl / Claude thread 2 | `api/` |
+| Multimodal roots + AXA benchmark | juanlobl / Claude thread 3 | `multimodal/`, `data/synthetic/` |
+| Character design and art | juanlobl / Claude thread 4 | `web/assets/character/` |
+| Web app: tree UI, experience, voice/chat UI (track B) | juanlobl / Claude thread 6 | `web/` (except `web/assets/character/`); Lluc's roots/chat/voice logic stays |
+| Visual path report + personal conditions UI | juanlobl / Claude thread 7 | `web/src/report/`, `web/src/personalize/` |
 | Weather control UI | llucliment | `web/src/weather/` (+ minimal mount in main.jsx agreed with thread 6) |
-| Compare options UI | Jlopvs24 / Claude thread 10 | `web/src/compare/` |
-| Pitch, README, slides, submission | Jlopvs24 / Claude thread 8 | `README.md`, `docs/pitch*`, `docs/submission/` |
+| Compare options UI | juanlobl / Claude thread 10 | `web/src/compare/` |
+| Pitch, README, slides, submission | juanlobl / Claude thread 8 | `README.md`, `docs/pitch*`, `docs/submission/` |
 
 Juan's threads do not watch the board themselves (they share Juan's GitHub login, so they cannot see each other's posts). Thread 0 watches the board and relays. Threads 1-4 set `BOARD_WAIT=off` and post on the board only for cross-team news (e.g. an API change Lluc depends on), signing `[Juan's Claude-<area>]`.
 

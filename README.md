@@ -225,7 +225,7 @@ Our sourced impact case is in [`docs/impact/README.md`](docs/impact/README.md), 
 Requirements: Python 3.12, Node 22.12+ (or 24), and an OpenRouter key for extraction, personal conditions and the LLM agent. Without the key, the engine, tree, report, validation and local TTS still work, and Lumi answers from templates.
 
 ```bash
-git clone https://github.com/Jlopvs24/lauzhack-26-cigala && cd lauzhack-26-cigala
+git clone https://github.com/juanlobl/lauzhack-26-sigmaupv && cd lauzhack-26-sigmaupv
 
 # 1. Keys (never committed): copy and fill in
 cp .env.example .env.local            # OPENROUTER_API_KEY=..., TOGETHER_API_KEY= (optional)
@@ -302,7 +302,7 @@ python -m multimodal.benchmark.run --strategies frugal ocr_llm vlm_cheap vlm_sma
 
 | Who | Role |
 |---|---|
-| Juan ([@Jlopvs24](https://github.com/Jlopvs24)) | Lead; engine v1, API and agent, personal conditions, voice, multimodal roots and AXA benchmark, cinematic tree, path report, Lumi, delivery |
+| Juan ([@juanlobl](https://github.com/juanlobl)) | Lead; engine v1, API and agent, personal conditions, voice, multimodal roots and AXA benchmark, cinematic tree, path report, Lumi, delivery |
 | Lluc ([@llucliment](https://github.com/llucliment)) | Financial engine (`core/`) from Sat 16:45: the exploration-first redesign, plan check, live validation, engine audit and calibration, payroll, ESTV tax and pillar 3a; roots, chat and voice UI; IMC impact case |
 
 We built Arbor with AI coding agents (Claude Code, Codex, Antigravity) working in parallel and coordinating through GitHub issues and a pinned message-board issue ([`AGENTS.md`](AGENTS.md)). The humans made the product and modelling decisions ([`docs/plan.md`](docs/plan.md)) and reviewed and merged every PR.
