@@ -51,8 +51,8 @@ gitleaks detect --source . --log-opts="--all" --redact
 **Make it public** (lead only):
 
 ```bash
-gh repo edit Jlopvs24/lauzhack-26-cigala --visibility public --accept-visibility-change-consequences
-gh repo view Jlopvs24/lauzhack-26-cigala --json visibility -q .visibility    # expect PUBLIC
+gh repo edit juanlobl/lauzhack-26-sigmaupv --visibility public --accept-visibility-change-consequences
+gh repo view juanlobl/lauzhack-26-sigmaupv --json visibility -q .visibility    # expect PUBLIC
 ```
 
 - [ ] Open the repo in a private window, logged out: the README renders and the mermaid diagram draws.

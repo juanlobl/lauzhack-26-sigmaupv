@@ -41,7 +41,7 @@ Every claim traces to the repo:
 
 ## Public link
 
-`https://github.com/Jlopvs24/lauzhack-26-cigala`. The repo is **private** today; make it public only after the secret scan in [`checklist.md`](checklist.md).
+`https://github.com/juanlobl/lauzhack-26-sigmaupv`. The repo is **private** today; make it public only after the secret scan in [`checklist.md`](checklist.md).
 
 ## Challenges to tick
 

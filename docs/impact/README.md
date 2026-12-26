@@ -1,6 +1,6 @@
 # IMC Tech for Good: understanding an exchange budget before committing
 
-Prepared for [issue #16](https://github.com/Jlopvs24/lauzhack-26-cigala/issues/16). Sources checked on **21 November 2026**. This is an impact case and a proposed pilot, not a report of achieved impact or an agreement with a partner.
+Prepared for [issue #16](https://github.com/juanlobl/lauzhack-26-sigmaupv/issues/16). Sources checked on **21 November 2026**. This is an impact case and a proposed pilot, not a report of achieved impact or an agreement with a partner.
 
 ## The problem and the evidence
 
